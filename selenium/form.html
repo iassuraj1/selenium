@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form created by Suraj</title>
+
+    <style>
+      *,
+      *::after,
+      *::before {
+        margin: 0px;
+        padding: 0px;
+        box-sizing: border-box;
+      }
+      .container {
+        max-width: 1440px;
+        margin: 0px auto;
+      }
+      navbar {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        background-color: black;
+        padding: 20px;
+        margin-bottom: 60px;
+      }
+      a li {
+        text-decoration: none;
+        color: white;
+        list-style-type: none;
+      }
+      a {
+        text-decoration: none;
+      }
+
+      .form-container {
+        max-width: 500px;
+        border: 1px solid black;
+        box-shadow: 2px 2px 5px 5px rgb(131, 163, 131);
+        border-radius: 20px;
+      }
+      form {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        margin: 0 auto;
+      }
+
+      body {
+        background-color: rgb(241, 241, 241);
+      }
+      input {
+        padding: 7px;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="container">
+      <navbar>
+        <a href="#"> <li>Home</li> </a>
+        <a href="#"> <li>About Us</li> </a>
+        <a href="#"> <li>Blogs</li> </a>
+        <a href="#"> <li>Contact</li></a>
+        <a href="#"><li>Login</li></a>
+      </navbar>
+    </header>
+    <main class="container">
+      <section>
+        <h1 style="text-align: center; margin-bottom: 40px">
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Eveniet,
+          reiciendis.
+        </h1>
+      </section>
+
+      <section>
+        <div class="container form-container">
+          <form action="">
+            <label for="firstname">First Name *</label>
+            <input
+              type="text"
+              id="lirstname"
+              name="firstname"
+              placeholder="First Name"
+              required
+            />
+            <br />
+            <label for="lastname">Last Name *</label>
+            <input
+              type="text"
+              id="lastname"
+              name="lastname"
+              placeholder="Last Name"
+            />
+            <br />
+            <label for="tel"> Number *</label>
+            <input
+              type="tel"
+              id="tel"
+              name="tel"
+              placeholder="Mobile No"
+              maxlength="10"
+              minlength="10"
+            />
+            <br />
+
+            <label for="bod"> Date of Birth</label>
+            <input
+              type="date"
+              id="bod"
+              name="bod"
+              placeholder="Date of Birth"
+            />
+            <br />
+            <label for="textbot"> Message</label>
+
+            <textarea id="textbot" placeholder="write your message"> </textarea>
+            <br />
+            <button
+              style="
+                background-color: black;
+                color: white;
+                padding: 10px 50px;
+                align-self: center;
+                border-radius: 10px;
+              "
+            >
+              Submit
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- <ul type="circle" class="container">
+      <li>itmes</li>
+      <li>items</li>
+      <li>items</li>
+      <li>items</li>
+      <li>items</li>
+    </ul> -->
+  </body>
+</html>
