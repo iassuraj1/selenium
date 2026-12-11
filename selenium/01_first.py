@@ -8,7 +8,7 @@ from urllib.parse import urljoin, urlparse, urldefrag
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
-website_url = "https://sapphireitsg.com/"
+website_url = "https://dir.indiamart.com/"
 
 # Email pattern
 email_pattern = r'[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}'
